@@ -16056,14 +16056,14 @@ __metadata:
   linkType: hard
 
 "dompurify@npm:^3.0.0":
-  version: 3.4.12
-  resolution: "dompurify@npm:3.4.12"
+  version: 3.5.1
+  resolution: "dompurify@npm:3.5.1"
   dependencies:
     "@types/trusted-types": "npm:^2.0.7"
   dependenciesMeta:
     "@types/trusted-types":
       optional: true
-  checksum: 10/f826b68920887eb75115a162facb42380d1c3fac441548217b30068c9fadeed14f63fa1f7a1d2ab6f63613e5a0f897aa245c9224d4abf7939cd8ae58c04646af
+  checksum: 10/c992394444b553fcfbb85adeca336503d62e822d64c8b5231206367b21cd8c0679fef03fa7dea3e611fb0552ccaf4d7eb3744464107f5394ce42deaa862d4f4f
   languageName: node
   linkType: hard
 
