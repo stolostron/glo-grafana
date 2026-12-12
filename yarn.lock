@@ -5815,23 +5815,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@locker/near-membrane-base@npm:0.13.6":
-  version: 0.13.6
-  resolution: "@locker/near-membrane-base@npm:0.13.6"
+"@locker/near-membrane-base@npm:0.19.2":
+  version: 0.19.2
+  resolution: "@locker/near-membrane-base@npm:0.19.2"
   dependencies:
-    "@locker/near-membrane-shared": "npm:0.13.6"
-  checksum: 10/308ff2a9a4a078837116d1ce140f9f367feb49f6a0802f7427ec225b594092d653918adceb9dd4a279c56433546002ccbcc64ada3fa0a72616ea598f061767bb
+    "@locker/near-membrane-shared": "npm:0.19.2"
+  checksum: 10/4eea99a48649969c819b4975b5a37a822c94a3110bc054a7f1e791ef68619d7b29c9f2f9c2c1dceebea011560a78f8d7792e2d04345e7001632b8fe891cd42d3
   languageName: node
   linkType: hard
 
-"@locker/near-membrane-dom@npm:0.13.6":
-  version: 0.13.6
-  resolution: "@locker/near-membrane-dom@npm:0.13.6"
+"@locker/near-membrane-dom@npm:0.19.2":
+  version: 0.19.2
+  resolution: "@locker/near-membrane-dom@npm:0.19.2"
   dependencies:
-    "@locker/near-membrane-base": "npm:0.13.6"
-    "@locker/near-membrane-shared": "npm:0.13.6"
-    "@locker/near-membrane-shared-dom": "npm:0.13.6"
-  checksum: 10/ad622f0a57c9041e396663c1cd293cdb1a98ae2a48a08616fc8331526d836716f7a25774a55d87d4b716f2ff0c03013239790a2261eb9c9992f570d75d7c0f8a
+    "@locker/near-membrane-base": "npm:0.19.2"
+    "@locker/near-membrane-shared": "npm:0.19.2"
+    "@locker/near-membrane-shared-dom": "npm:0.19.2"
+  checksum: 10/b642f65442494b88d51a76257bfb9a9e24e57364cefc0b212d24e7014100986579441ec18a303bca510581da54ef6f3b4ab5122da42c87424401143dd08e0aa7
   languageName: node
   linkType: hard
 
@@ -5844,10 +5844,26 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@locker/near-membrane-shared-dom@npm:0.19.2":
+  version: 0.19.2
+  resolution: "@locker/near-membrane-shared-dom@npm:0.19.2"
+  dependencies:
+    "@locker/near-membrane-shared": "npm:0.19.2"
+  checksum: 10/8465f39ac50686d185215d9067e6b85c0cbb393bed752b9aa7e11b8784804755e6f25bb1564db17bc9145ad34f29b5dbe472bae90d3d680326c8324833b6c039
+  languageName: node
+  linkType: hard
+
 "@locker/near-membrane-shared@npm:0.13.6":
   version: 0.13.6
   resolution: "@locker/near-membrane-shared@npm:0.13.6"
   checksum: 10/4596c9167f27483cd1875a70f25f395125943ff4dcc5b03e95f785ccc00d8b767c2b1d8e81271f7923ec5c6189efcd58d4c5f531bdf45be2be37fdd6ac7a6023
+  languageName: node
+  linkType: hard
+
+"@locker/near-membrane-shared@npm:0.19.2":
+  version: 0.19.2
+  resolution: "@locker/near-membrane-shared@npm:0.19.2"
+  checksum: 10/0356d2b0bf99f95ad63343b0a0bc870e93a67a61fd04eefaf88c82c2b35a386f26fb74a80f2741590fdc0dafc0a0bbff4c6722c16c9f58b7132234f60ca7c622
   languageName: node
   linkType: hard
 
@@ -19200,7 +19216,7 @@ __metadata:
     "@lezer/common": "npm:1.2.1"
     "@lezer/highlight": "npm:1.2.0"
     "@lezer/lr": "npm:1.3.3"
-    "@locker/near-membrane-dom": "npm:0.13.6"
+    "@locker/near-membrane-dom": "npm:0.19.2"
     "@locker/near-membrane-shared": "npm:0.13.6"
     "@locker/near-membrane-shared-dom": "npm:0.13.6"
     "@manypkg/get-packages": "npm:^2.2.0"
