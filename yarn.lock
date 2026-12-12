@@ -4650,7 +4650,7 @@ __metadata:
     "@lezer/lr": "npm:1.4.0"
     "@prometheus-io/lezer-promql": "npm:0.52.1"
     "@reduxjs/toolkit": "npm:2.2.5"
-    "@rollup/plugin-image": "npm:3.0.3"
+    "@rollup/plugin-image": "npm:3.1.0"
     "@rollup/plugin-node-resolve": "npm:15.3.1"
     "@swc/core": "npm:1.4.2"
     "@swc/helpers": "npm:0.5.11"
@@ -7495,18 +7495,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rollup/plugin-image@npm:3.0.3":
-  version: 3.0.3
-  resolution: "@rollup/plugin-image@npm:3.0.3"
+"@rollup/plugin-image@npm:3.1.0":
+  version: 3.1.0
+  resolution: "@rollup/plugin-image@npm:3.1.0"
   dependencies:
-    "@rollup/pluginutils": "npm:^5.0.1"
+    "@rollup/pluginutils": "npm:^5.6.0"
     mini-svg-data-uri: "npm:^1.4.4"
   peerDependencies:
-    rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
+    rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
   peerDependenciesMeta:
     rollup:
       optional: true
-  checksum: 10/30363d50c3d43fc35add135ce1b9591a69f378d696829724ce229e7c78ed00bc646280c150bd4b872d9359aeee656fae7107876c802dd7374aa71e21cb0af371
+  checksum: 10/757af522a4e48b3910407ccefc57581e57c4d4d40b782d076c6ac9237a8804c404c04eae2f46dccd5bb612ddfd1aa70b5eb3de583830e4972a4b5799ecbc92e6
   languageName: node
   linkType: hard
 
@@ -7618,6 +7618,22 @@ __metadata:
     rollup:
       optional: true
   checksum: 10/abb15eaec5b36f159ec351b48578401bedcefdfa371d24a914cfdbb1e27d0ebfbf895299ec18ccc343d247e71f2502cba21202bc1362d7ef27d5ded699e5c2b2
+  languageName: node
+  linkType: hard
+
+"@rollup/pluginutils@npm:^5.6.0":
+  version: 5.6.1
+  resolution: "@rollup/pluginutils@npm:5.6.1"
+  dependencies:
+    "@types/estree": "npm:^1.0.0"
+    estree-walker: "npm:^2.0.2"
+    picomatch: "npm:^4.0.4"
+  peerDependencies:
+    rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
+  peerDependenciesMeta:
+    rollup:
+      optional: true
+  checksum: 10/31a10ee3d937e712772647c8503415d3f08ed92e3b0a4176850b93049cc952ad38c9609beb79b89ad2dfd58b465ad1a251b95177f74902688bb2545b68625af6
   languageName: node
   linkType: hard
 
