@@ -5851,6 +5851,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@locker/near-membrane-shared@npm:0.19.2":
+  version: 0.19.2
+  resolution: "@locker/near-membrane-shared@npm:0.19.2"
+  checksum: 10/0356d2b0bf99f95ad63343b0a0bc870e93a67a61fd04eefaf88c82c2b35a386f26fb74a80f2741590fdc0dafc0a0bbff4c6722c16c9f58b7132234f60ca7c622
+  languageName: node
+  linkType: hard
+
 "@manypkg/find-root@npm:^2.2.2":
   version: 2.2.3
   resolution: "@manypkg/find-root@npm:2.2.3"
@@ -19201,7 +19208,7 @@ __metadata:
     "@lezer/highlight": "npm:1.2.0"
     "@lezer/lr": "npm:1.3.3"
     "@locker/near-membrane-dom": "npm:0.13.6"
-    "@locker/near-membrane-shared": "npm:0.13.6"
+    "@locker/near-membrane-shared": "npm:0.19.2"
     "@locker/near-membrane-shared-dom": "npm:0.13.6"
     "@manypkg/get-packages": "npm:^2.2.0"
     "@msagl/core": "npm:^1.1.19"
