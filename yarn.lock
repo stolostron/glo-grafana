@@ -5013,7 +5013,7 @@ __metadata:
     react: "npm:18.3.1"
     react-beautiful-dnd: "npm:13.1.1"
     react-calendar: "npm:4.8.0"
-    react-colorful: "npm:5.6.1"
+    react-colorful: "npm:5.9.0"
     react-custom-scrollbars-2: "npm:4.5.0"
     react-dom: "npm:18.3.1"
     react-dropzone: "npm:14.2.3"
@@ -27544,7 +27544,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-colorful@npm:5.6.1, react-colorful@npm:^5.1.2":
+"react-colorful@npm:5.9.0":
+  version: 5.9.0
+  resolution: "react-colorful@npm:5.9.0"
+  peerDependencies:
+    react: ">=16.8.0"
+    react-dom: ">=16.8.0"
+  checksum: 10/03a8fde10fc16e4a9b57ccbb73382b10e974511ae8afb384580c54fdc963f9e31872abc4a869779b41b0ad8402591ed4265177cd2515f4ba304b59498acba6f9
+  languageName: node
+  linkType: hard
+
+"react-colorful@npm:^5.1.2":
   version: 5.6.1
   resolution: "react-colorful@npm:5.6.1"
   peerDependencies:
