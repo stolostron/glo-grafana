@@ -19409,7 +19409,7 @@ __metadata:
     rc-slider: "npm:10.6.2"
     rc-time-picker: "npm:3.7.3"
     rc-tree: "npm:5.8.7"
-    re-resizable: "npm:6.9.17"
+    re-resizable: "npm:6.11.3"
     react: "npm:18.3.1"
     react-beautiful-dnd: "npm:13.1.1"
     react-diff-viewer: "npm:^3.1.1"
@@ -27496,13 +27496,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"re-resizable@npm:6.9.17":
-  version: 6.9.17
-  resolution: "re-resizable@npm:6.9.17"
+"re-resizable@npm:6.11.3":
+  version: 6.11.3
+  resolution: "re-resizable@npm:6.11.3"
   peerDependencies:
-    react: ^16.13.1 || ^17.0.0 || ^18.0.0
-    react-dom: ^16.13.1 || ^17.0.0 || ^18.0.0
-  checksum: 10/768c3a0fe39d6916caf4e003240d326d62c4d7512c7d3115cc2a98085416fdba80097afdbb93df57b69543c41ce56b33589f2fea6987cd5149faa83cf11c8ba1
+    react: ^16.13.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
+    react-dom: ^16.13.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
+  checksum: 10/de3fbf082f356b1cafe21764dd19bafdf049953c73eb246d980d274c5e33050fd0a4f16a0671f569b7260c1224d74088fd3d2757926f67ffd71d5d5e085c6037
   languageName: node
   linkType: hard
 
