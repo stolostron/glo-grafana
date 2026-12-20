@@ -5959,7 +5959,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@msagl/core@npm:^1.1.19, @msagl/core@npm:^1.1.24":
+"@msagl/core@npm:^1.1.19":
   version: 1.1.24
   resolution: "@msagl/core@npm:1.1.24"
   dependencies:
@@ -5971,25 +5971,36 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@msagl/drawing@npm:^1.1.24":
-  version: 1.1.24
-  resolution: "@msagl/drawing@npm:1.1.24"
+"@msagl/core@npm:^1.1.28":
+  version: 1.1.28
+  resolution: "@msagl/core@npm:1.1.28"
   dependencies:
-    "@msagl/core": "npm:^1.1.24"
-  checksum: 10/b49e50cf9e581e3c56cf747bd34c16e8028768fb799283ae19985c423aed3789460c88f33e0b8d363cf5fe9aa1d99d5b36cf77ebe5c279b2c113f8ff11151317
+    queue-typescript: "npm:^1.0.1"
+    stack-typescript: "npm:^1.0.4"
+    typescript-string-operations: "npm:^1.4.1"
+  checksum: 10/dfd044adeb3bf9195767ba641503b51eabb10c71ff75428a6f1a7649742465f93477f11c7e42b6a73103328f167d182729eb200b2db5485eaf51b5a9f934cff2
+  languageName: node
+  linkType: hard
+
+"@msagl/drawing@npm:^1.1.28":
+  version: 1.1.28
+  resolution: "@msagl/drawing@npm:1.1.28"
+  dependencies:
+    "@msagl/core": "npm:^1.1.28"
+  checksum: 10/9c394ee5514e43c8cd68c379c9f583f4ef503981981d46dfeb3ee98089daf658384b0253c70e9e6c49bdf9a524b615b6265a6655e26ba39f51531473541496da
   languageName: node
   linkType: hard
 
 "@msagl/parser@npm:^1.1.19":
-  version: 1.1.24
-  resolution: "@msagl/parser@npm:1.1.24"
+  version: 1.1.28
+  resolution: "@msagl/parser@npm:1.1.28"
   dependencies:
-    "@msagl/core": "npm:^1.1.24"
-    "@msagl/drawing": "npm:^1.1.24"
+    "@msagl/core": "npm:^1.1.28"
+    "@msagl/drawing": "npm:^1.1.28"
     "@types/parse-color": "npm:^1.0.1"
     dotparser: "npm:^1.1.1"
     parse-color: "npm:^1.0.0"
-  checksum: 10/6c310901805ed570c44ec7209b164856484586b31e8e17991924c87da1f4e5aefad1d564e426e1de5a8b1127b63af15ce30e9c0f30ad76523f80942f81e69217
+  checksum: 10/b5fd3fee22af7e8db5a3ad4d3ca6d406dd566709d69df26541d38e31866f0cbc3df5765a11541aa5cc253ad3e782e7a330e6bf8c68d83e6db725bf0b69a84058
   languageName: node
   linkType: hard
 
