@@ -10466,12 +10466,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react-resizable@npm:3.0.7":
-  version: 3.0.7
-  resolution: "@types/react-resizable@npm:3.0.7"
+"@types/react-resizable@npm:4.0.0":
+  version: 4.0.0
+  resolution: "@types/react-resizable@npm:4.0.0"
   dependencies:
-    "@types/react": "npm:*"
-  checksum: 10/e66dfabcb614f1da1f561d0ecaf1dc384fc0e361d97fa7b219f04f8b85ad9dd2576437117af52ae6bf33644061db2d9452e0a4aadfe457588d93a36d2db8de0b
+    react-resizable: "npm:*"
+  checksum: 10/d541855aad733c9173060729ad29d159c6ab73ead454236038ae294b49f77fe614f9b9c12ae45b669b2bd0779786c9c64281ea86f3122da71cb82164b07ff303
   languageName: node
   linkType: hard
 
@@ -19267,7 +19267,7 @@ __metadata:
     "@types/react-dom": "npm:18.3.7"
     "@types/react-grid-layout": "npm:1.3.6"
     "@types/react-highlight-words": "npm:0.20.0"
-    "@types/react-resizable": "npm:3.0.7"
+    "@types/react-resizable": "npm:4.0.0"
     "@types/react-router": "npm:5.1.20"
     "@types/react-router-dom": "npm:5.3.3"
     "@types/react-table": "npm:7.7.20"
@@ -27659,6 +27659,20 @@ __metadata:
   languageName: node
   linkType: hard
 
+"react-draggable@npm:^5.0.0":
+  version: 5.0.0
+  resolution: "react-draggable@npm:5.0.0"
+  peerDependencies:
+    "@types/react": ">= 16.3.0"
+    react: ">= 16.3.0"
+    react-dom: ">= 16.3.0"
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+  checksum: 10/558a84ce73e11aad9e1654e6c4b3137622f6886092013eade9e67d11834d145ca0aaba49d1c453980a4a6f3c4e6d97c86c910d96ea55df3e4eab70ac49a53b21
+  languageName: node
+  linkType: hard
+
 "react-dropzone@npm:14.2.3, react-dropzone@npm:^14.2.3":
   version: 14.2.3
   resolution: "react-dropzone@npm:14.2.3"
@@ -28051,6 +28065,18 @@ __metadata:
     "@types/react":
       optional: true
   checksum: 10/f0646ac384ce3852d1f41e30a9f9e251b11cf3b430d1d114c937c8fa7f90a895c06378d0d6b6ff0b2d00cbccf15e845921944fd6074ae67a0fb347a718106d88
+  languageName: node
+  linkType: hard
+
+"react-resizable@npm:*":
+  version: 5.0.0
+  resolution: "react-resizable@npm:5.0.0"
+  dependencies:
+    react-draggable: "npm:^5.0.0"
+  peerDependencies:
+    react: ">= 16.3"
+    react-dom: ">= 16.3"
+  checksum: 10/9e2d8e19da9c051f99d221c6fdaa5443ac0551604b41c413d7b8f451d9d83b9c362d46371c63c23deeb21127b17e0d76c573cb56d7ae491b6848e0f45fd8d6b1
   languageName: node
   linkType: hard
 
