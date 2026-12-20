@@ -5960,14 +5960,13 @@ __metadata:
   linkType: hard
 
 "@msagl/core@npm:^1.1.19, @msagl/core@npm:^1.1.24":
-  version: 1.1.24
-  resolution: "@msagl/core@npm:1.1.24"
+  version: 1.1.28
+  resolution: "@msagl/core@npm:1.1.28"
   dependencies:
     queue-typescript: "npm:^1.0.1"
-    reliable-random: "npm:^0.0.1"
     stack-typescript: "npm:^1.0.4"
     typescript-string-operations: "npm:^1.4.1"
-  checksum: 10/1a80801c7f6f4775c9af4b0b25dc7de4216b56aefb95ed10394e1e87c549a882c71aee9061a6e2f3074025113aef9691f06a0ccc06f3da65c296442a1a1bbbed
+  checksum: 10/dfd044adeb3bf9195767ba641503b51eabb10c71ff75428a6f1a7649742465f93477f11c7e42b6a73103328f167d182729eb200b2db5485eaf51b5a9f934cff2
   languageName: node
   linkType: hard
 
@@ -28843,13 +28842,6 @@ __metadata:
   version: 0.2.7
   resolution: "relateurl@npm:0.2.7"
   checksum: 10/f5d6ba58f2a5d5076389090600c243a0ba7072bcf347490a09e4241e2427ccdb260b4e22cea7be4f1fcd3c2bf05908b1e0d0bc9605e3199d4ecf37af1d5681fa
-  languageName: node
-  linkType: hard
-
-"reliable-random@npm:^0.0.1":
-  version: 0.0.1
-  resolution: "reliable-random@npm:0.0.1"
-  checksum: 10/dbd1fe95dcea9004a0b64540a29c72832c605957a06d26eb762e6600835981ee4949ce7e15b303dcc5c44e9a976357d560f4b6f625fdfaf17f611c65a0150975
   languageName: node
   linkType: hard
 
