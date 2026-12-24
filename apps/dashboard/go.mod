@@ -141,3 +141,5 @@ require (
 	sigs.k8s.io/structured-merge-diff/v6 v6.3.2-0.20260122202528-d9cc6641c482 // indirect
 	sigs.k8s.io/yaml v1.6.0 // indirect
 )
+
+replace github.com/elazarl/goproxy v1.8.0 => github.com/elazarl/goproxy v1.9.4
