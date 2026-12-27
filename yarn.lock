@@ -4326,7 +4326,7 @@ __metadata:
     react: "npm:18.2.0"
     react-dom: "npm:18.2.0"
     react-use: "npm:17.5.0"
-    rimraf: "npm:5.0.10"
+    rimraf: "npm:6.1.6"
     rollup: "npm:2.79.1"
     rollup-plugin-dts: "npm:^5.0.0"
     rollup-plugin-esbuild: "npm:5.0.0"
@@ -4352,7 +4352,7 @@ __metadata:
     "@rollup/plugin-node-resolve": "npm:15.3.1"
     "@types/node": "npm:20.14.2"
     esbuild: "npm:0.28.1"
-    rimraf: "npm:5.0.10"
+    rimraf: "npm:6.1.6"
     rollup: "npm:2.79.1"
     rollup-plugin-dts: "npm:^5.0.0"
     rollup-plugin-esbuild: "npm:5.0.0"
@@ -4768,7 +4768,7 @@ __metadata:
     lodash: "npm:4.17.21"
     react: "npm:18.3.1"
     react-dom: "npm:18.3.1"
-    rimraf: "npm:5.0.10"
+    rimraf: "npm:6.1.6"
     rollup: "npm:2.79.1"
     rollup-plugin-dts: "npm:^5.0.0"
     rollup-plugin-esbuild: "npm:5.0.0"
@@ -4805,7 +4805,7 @@ __metadata:
     prettier: "npm:3.3.1"
     react: "npm:18.2.0"
     react-dom: "npm:18.2.0"
-    rimraf: "npm:5.0.10"
+    rimraf: "npm:6.1.6"
     rollup: "npm:2.79.1"
     rollup-plugin-dts: "npm:^6.1.0"
     rollup-plugin-esbuild: "npm:5.0.0"
@@ -4847,7 +4847,7 @@ __metadata:
     "@rollup/plugin-node-resolve": "npm:15.3.1"
     esbuild: "npm:0.28.1"
     glob: "npm:^10.2.7"
-    rimraf: "npm:5.0.10"
+    rimraf: "npm:6.1.6"
     rollup: "npm:2.79.1"
     rollup-plugin-dts: "npm:^5.0.0"
     rollup-plugin-esbuild: "npm:5.0.0"
@@ -5030,7 +5030,7 @@ __metadata:
     react-transition-group: "npm:4.4.5"
     react-use: "npm:17.5.0"
     react-window: "npm:1.8.10"
-    rimraf: "npm:5.0.10"
+    rimraf: "npm:6.1.6"
     rollup: "npm:2.79.1"
     rollup-plugin-copy: "npm:3.5.0"
     rollup-plugin-dts: "npm:^5.0.0"
@@ -5203,6 +5203,13 @@ __metadata:
     wrap-ansi: "npm:^8.1.0"
     wrap-ansi-cjs: "npm:wrap-ansi@^7.0.0"
   checksum: 10/e9ed5fd27c3aec1095e3a16e0c0cf148d1fee55a38665c35f7b3f86a9b5d00d042ddaabc98e8a1cb7463b9378c15f22a94eb35e99469c201453eb8375191f243
+  languageName: node
+  linkType: hard
+
+"@isaacs/nonrecursive-glob-match@npm:^1.1.13":
+  version: 1.1.13
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.13"
+  checksum: 10/3337f619fa48f64c44337eee1e37af7089a95d5eedf935152ea2d1c6784b429331675702c87af97c79599f4491ad272daab5d8c5b6ca279fa12f2e15c586caa5
   languageName: node
   linkType: hard
 
@@ -13040,6 +13047,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"brace-expansion@npm:^5.1.6":
+  version: 5.1.6
+  resolution: "brace-expansion@npm:5.1.6"
+  dependencies:
+    balanced-match: "npm:^4.0.2"
+  checksum: 10/866be7cd4fb312524ff1da81d618c05c69b71c91971482584e9957a9c6b935c1426e68aba845e486b61654122ed8e4284eb8783c9623355840c8d506049997d6
+  languageName: node
+  linkType: hard
+
 "brace@npm:0.11.1":
   version: 0.11.1
   resolution: "brace@npm:0.11.1"
@@ -18978,6 +18994,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"glob@npm:^15.0.9":
+  version: 15.0.16
+  resolution: "glob@npm:15.0.16"
+  dependencies:
+    minimatch: "npm:^11.0.28"
+    path-scurry: "npm:^4.1.6"
+  checksum: 10/c600282edf2f641935c925a75e9afa8c70f5ea9d4807b880ed8b0bc2eb307ac0c10e7bca0250ee250211a91e7a5342922470ccd4005eb3f7cec687a609093d7c
+  languageName: node
+  linkType: hard
+
 "glob@npm:^7.1.2, glob@npm:^7.1.3, glob@npm:^7.1.4":
   version: 7.2.3
   resolution: "glob@npm:7.2.3"
@@ -19447,7 +19473,7 @@ __metadata:
     redux-thunk: "npm:3.1.0"
     regenerator-runtime: "npm:0.14.1"
     reselect: "npm:5.1.1"
-    rimraf: "npm:5.0.10"
+    rimraf: "npm:6.1.6"
     rudder-sdk-js: "npm:2.48.8"
     rxjs: "npm:7.8.1"
     sass: "npm:1.77.4"
@@ -24107,6 +24133,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"minimatch@npm:^11.0.28":
+  version: 11.0.28
+  resolution: "minimatch@npm:11.0.28"
+  dependencies:
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.13"
+    brace-expansion: "npm:^5.1.6"
+  checksum: 10/7d2b5e9f5ff43020265adb6cfb3b5411cf908b689993db29686b842210074289026eb708ab851071b742514f7d64d6317e142c4a69320ccd6aa1b8eb6a021474
+  languageName: node
+  linkType: hard
+
 "minimatch@npm:^3.0.2, minimatch@npm:^3.0.4, minimatch@npm:^3.0.5, minimatch@npm:^3.1.1, minimatch@npm:^3.1.2":
   version: 3.1.2
   resolution: "minimatch@npm:3.1.2"
@@ -25819,7 +25855,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"package-json-from-dist@npm:^1.0.0":
+"package-json-from-dist@npm:^1.0.0, package-json-from-dist@npm:^1.0.1":
   version: 1.0.1
   resolution: "package-json-from-dist@npm:1.0.1"
   checksum: 10/58ee9538f2f762988433da00e26acc788036914d57c71c246bf0be1b60cdbd77dd60b6a3e1a30465f0b248aeb80079e0b34cb6050b1dfa18c06953bb1cbc7602
@@ -26073,6 +26109,13 @@ __metadata:
     lru-cache: "npm:^10.2.0"
     minipass: "npm:^5.0.0 || ^6.0.2 || ^7.0.0"
   checksum: 10/5e8845c159261adda6f09814d7725683257fcc85a18f329880ab4d7cc1d12830967eae5d5894e453f341710d5484b8fdbbd4d75181b4d6e1eb2f4dc7aeadc434
+  languageName: node
+  linkType: hard
+
+"path-scurry@npm:^4.1.6":
+  version: 4.1.6
+  resolution: "path-scurry@npm:4.1.6"
+  checksum: 10/ebd5d9e811feb31cd9c4c54734bf02a780e16a3d8bb90c93f89d2313cfb9c5f20b3906f4bbf5453affb1c034a11ebd9caf8885e7bc5b1a33c74e17918c45fe57
   languageName: node
   linkType: hard
 
@@ -29162,14 +29205,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rimraf@npm:5.0.10":
-  version: 5.0.10
-  resolution: "rimraf@npm:5.0.10"
+"rimraf@npm:6.1.6":
+  version: 6.1.6
+  resolution: "rimraf@npm:6.1.6"
   dependencies:
-    glob: "npm:^10.3.7"
+    glob: "npm:^15.0.9"
+    package-json-from-dist: "npm:^1.0.1"
   bin:
     rimraf: dist/esm/bin.mjs
-  checksum: 10/f3b8ce81eecbde4628b07bdf9e2fa8b684e0caea4999acb1e3b0402c695cd41f28cd075609a808e61ce2672f528ca079f675ab1d8e8d5f86d56643a03e0b8d2e
+  checksum: 10/676459bbd58c7ab17dd8e1d20c50b330cd3c33e1393a21e2689431c6606fb15c00dba76d7dfaecad8180d31e60bf80c904c5c19e8298939cccbebfa6725ae85c
   languageName: node
   linkType: hard
 
